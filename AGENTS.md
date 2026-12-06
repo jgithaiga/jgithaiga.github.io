@@ -13,7 +13,7 @@ Static personal site for Julius Githaiga, published on GitHub Pages from this re
 | `main.js` | Footer year + scroll reveals |
 | `.impeccable.md` | Design context (audience, brand, aesthetic) |
 | `docs/portfolio-showcase-plan.md` | Product attribution, work order, tracker |
-| `docs/Julius Githaiga - CV.md` | Source of truth for dates and roles |
+| `docs/Julius Githaiga - CV.md` / `.pdf` | Source of truth for dates and roles; PDF linked from Contact |
 
 Keep changes small and on-purpose. Prefer editing existing sections over inventing new page patterns.
 

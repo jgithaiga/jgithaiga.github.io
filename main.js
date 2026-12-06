@@ -26,5 +26,19 @@
     }
   );
 
-  reveals.forEach((el) => observer.observe(el));
+  // Hero always reveals on load (stagger still comes from CSS delays). Also
+  // reveal anything already in the viewport; the bottom rootMargin can leave
+  // near-fold elements stuck invisible until the user scrolls.
+  const alreadyOnScreen = (el) => {
+    const rect = el.getBoundingClientRect();
+    return rect.top <= window.innerHeight && rect.bottom >= 0;
+  };
+
+  reveals.forEach((el) => {
+    if (el.closest(".hero") || alreadyOnScreen(el)) {
+      el.classList.add("is-visible");
+      return;
+    }
+    observer.observe(el);
+  });
 })();
