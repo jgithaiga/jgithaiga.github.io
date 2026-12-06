@@ -90,7 +90,7 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 | D2 | Gora flagship layout | Separate KiX + GoraAlpha **or** one combined Gora Network entry | Julius | ☑ done | **Separate** KiX + Gora/GoraAlpha; both tagged Gora Network |
 | D3 | Contact CTA | mailto / Calendly / both | Julius | ☑ done | **mailto:** `juliusgthg@gmail.com` (hero + contact primary) |
 | D4 | Public OK + live URLs | Baasi, LuminousCV (+ whether to name Lengo/Soko while WIP; optional Nicely, Fort Living) | Julius | ☑ done | Baasi → `baasi.com`; LuminousCV live; Lengo/Soko named in Experience only |
-| D5 | Resume | PDF in `files/` + hero link? | Julius | ☑ wontfix | Markdown CV exists; no PDF link this pass |
+| D5 | Resume | PDF in `docs/` + hero link? | Julius | ☑ wontfix | Markdown CV exists; no PDF link this pass |
 | D6 | Org attribution pattern | Title “· Third River” / “· Gora” / “Okolea subsidiary” / Experience-only | Julius | ☑ done | `.work-org` line under each title |
 
 ### Phase 1 — Selected work (`index.html`)
@@ -114,7 +114,7 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 | E1 | Add Third River Solutions role to Experience (co-founder / delivery) | ☑ done | Shipped Baasi + LuminousCV; building Lengo + Soko |
 | E2 | Present-tense roles clear (Okolea / Third River); Gora end date accurate | ☑ done | TR Present; Okolea Consultant Present; CTO ended Dec 2021; Gora through Jan 2026 |
 | E2b | Gora Experience blurb names KiX + GoraAlpha as Gora Network products | ☑ done | Under Gora Network entry |
-| E2c | Okolea Experience aligned to CV (CTO Jun 2018–Dec 2021; Consultant Dec 2021–Present; Lead MVP launch) | ☑ done | Matched `files/Julius Githaiga - CV Fullstack.md`; Eneza stays in Selected work |
+| E2c | Okolea Experience aligned to CV (CTO Jun 2018–Dec 2021; Consultant Dec 2021–Present; Lead MVP launch) | ☑ done | Matched `docs/Julius Githaiga - CV.md`; Eneza stays in Selected work |
 | E3 | Optional: other non-TR / non-Okolea clients as partner lines if accurate | ☑ wontfix | Skipped this pass |
 | E4 | About: keep Third River mention; point to Experience for product list | ☑ done | Short pointer to Experience |
 
@@ -138,8 +138,8 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
-| P1 | OG image: name + one-line positioning | ☑ done | `files/og-image.png` + og/twitter meta |
-| P2 | Resume PDF under `files/` + link from hero/contact | ☑ partial | Markdown CV linked from Contact (no PDF; D5 still wontfix) |
+| P1 | OG image: name + one-line positioning | ☑ done | `og-image.png` + og/twitter meta |
+| P2 | Resume PDF under `docs/` + link from hero/contact | ☑ partial | Markdown CV linked from Contact (no PDF; D5 still wontfix) |
 | P3 | Meta description reflects new flagships if positioning shifts | ☑ done | Mentions Okolea, Third River, Gora |
 | P4 | Visual pass: spacing, reveal order, mobile — preserve `.impeccable.md` | ☑ done | Desktop + mobile preview; nav/notes/work-org OK |
 | P5 | README: note docs plan + any new files | ☑ done | Plan + OG + CV noted |
