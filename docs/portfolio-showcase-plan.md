@@ -89,7 +89,7 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 | D1 | How to surface Lengo / Soko (WIP) | Experience-only · short “Building now” line · omit names until launch | Julius | ☑ done | **Experience-only** — named as in development under Third River |
 | D2 | Gora flagship layout | Separate KiX + GoraAlpha **or** one combined Gora Network entry | Julius | ☑ done | **Separate** KiX + Gora/GoraAlpha; both tagged Gora Network |
 | D3 | Contact CTA | mailto / Calendly / both | Julius | ☑ done | **mailto:** `juliusgthg@gmail.com` (hero + contact primary) |
-| D4 | Public OK + live URLs | Baasi, LuminousCV (+ whether to name Lengo/Soko while WIP; optional Nicely, Fort Living) | Julius | ☑ done | LuminousCV live; Baasi kept as title-only (baasi.com is unrelated CPaaS); Lengo/Soko named in Experience only |
+| D4 | Public OK + live URLs | Baasi, LuminousCV (+ whether to name Lengo/Soko while WIP; optional Nicely, Fort Living) | Julius | ☑ done | Baasi → `https://baasi-dev.web.app/`; LuminousCV live; no goraalpha.com; Lengo/Soko named in Experience only |
 | D5 | Resume | PDF in `docs/` + hero link? | Julius | ☑ done | PDF in `docs/`; linked from Contact (not hero) |
 | D6 | Org attribution pattern | Title “· Third River” / “· Gora” / “Okolea subsidiary” / Experience-only | Julius | ☑ done | `.work-org` line under each title |
 
@@ -99,7 +99,7 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 | --- | --- | --- | --- |
 | W1 | Attribute LuminousCV as Third River work (keep URL/outcome; apply D6) | ☑ done | Clear TR affiliation on the item |
 | W2 | Surface Lengo / Soko per D1 only (Experience and/or Building now — **not** shipped work items) | ☑ done | Named in Third River Experience as in development |
-| W3 | Add Baasi as Third River flagship (admin + driver + cloud; apply D6) | ☑ done | Title + Third River org; no product URL (baasi.com mismatch) |
+| W3 | Add Baasi as Third River flagship (admin + driver + cloud; apply D6) | ☑ done | Linked to `https://baasi-dev.web.app/` |
 | W4 | Attribute KiX as Gora work; keep separate or merge with GoraAlpha per D2 | ☑ done | Separate item; Gora Network org line |
 | W4b | Expand Eneza (Malipo/SACCO) and attribute as Okolea subsidiary; nest under Okolea item if over budget | ☑ done | Separate item #02; “Okolea subsidiary” |
 | W5 | Open source strip: keep flutter_sms_inbox; add node-financejs | ☑ partial | flutter_sms_inbox kept; **node-financejs skipped** (private GitHub 404) |
@@ -208,6 +208,7 @@ Use only after D1/D2/D4/D6. Placeholders in brackets. Third River products shoul
 | 2026-12-06 | Synced Okolea Experience to updated CV: Consultant Dec 2021–Present; CTO Jun 2018–Dec 2021; Lead MVP-launch copy; Eneza attribution remains on Selected work only. |
 | 2026-12-06 | Continued implementation: OG image + social meta; How it shipped notes (Okolea, GoraAlpha, LuminousCV); CV link; availability lede; Okolea outcome synced to MVP→scale; local preview validated. Remaining: S3 screenshots, X2/X3 ship, W8 post-launch. |
 | 2026-12-06 | Code-review fixes: reveal `.js` class only after `main.js` init; Baasi unlinked (live baasi.com ≠ school ops); D5/P2 marked done for PDF Contact link; em dashes replaced in `index.html`. |
+| 2026-12-06 | Baasi linked to `https://baasi-dev.web.app/`; removed `goraalpha.com` links (Gora keeps `gora.fi`; note title → `#work`). |
 
 ---
 
