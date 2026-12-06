@@ -428,6 +428,16 @@ a:focus-visible {
   color: var(--color-ink-muted);
 }
 
+.work-more {
+  margin: calc(var(--space-md) * -1) 0 var(--space-xl);
+}
+
+.work-more a {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
 .stack {
   display: flex;
   flex-wrap: wrap;
@@ -446,6 +456,74 @@ a:focus-visible {
   color: var(--color-ink-muted);
   background: var(--color-surface);
   border-radius: var(--radius-sm);
+}
+
+/* Case notes */
+
+.notes {
+  background: var(--color-bg);
+}
+
+.case-note {
+  padding-block: var(--space-3xl);
+  border-top: 1px solid var(--color-border);
+  max-width: 52rem;
+}
+
+.case-note:last-child {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.case-note-title {
+  margin: 0 0 var(--space-xs);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.case-note-title a {
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.case-note-title a:hover {
+  color: var(--color-accent);
+}
+
+.case-note-dl {
+  margin: var(--space-xl) 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.case-note-dl div {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+@media (min-width: 640px) {
+  .case-note-dl div {
+    grid-template-columns: 6.5rem 1fr;
+    gap: var(--space-xl);
+    align-items: baseline;
+  }
+}
+
+.case-note-dl dt {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-subtle);
+}
+
+.case-note-dl dd {
+  margin: 0;
+  max-width: var(--measure);
+  color: var(--color-ink-muted);
 }
 
 /* Experience */

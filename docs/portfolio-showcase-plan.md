@@ -124,33 +124,33 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 | --- | --- | --- | --- |
 | C1 | Hero / Contact: add email or calendar CTA per D3 | ☑ done | Email primary on hero + contact |
 | C2 | Keep LinkedIn + Third River + GitHub | ☑ done | LinkedIn + GitHub in contact links; TR secondary CTA |
-| C3 | Optional “Available for …” line if open to hire/contract | ☐ todo | Deferred — confirm availability copy |
+| C3 | Optional “Available for …” line if open to hire/contract | ☑ done | Contact lede: open to hiring / collaboration / products to ship |
 
 ### Phase 4 — Case studies (optional)
 
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
-| S1 | Choose 2–3 deep dives (suggested: Okolea, LuminousCV or Baasi, GoraAlpha) — not Lengo/Soko until shipped | ☐ todo | List locked |
-| S2 | Add anchors or short pages: problem → role → architecture → result | ☐ todo | Linked from work titles |
-| S3 | Screenshots / stills (product UI, not stock) | ☐ todo | At least one visual per case study |
+| S1 | Choose 2–3 deep dives (suggested: Okolea, LuminousCV or Baasi, GoraAlpha) — not Lengo/Soko until shipped | ☑ done | Okolea, GoraAlpha, LuminousCV |
+| S2 | Add anchors or short pages: problem → role → architecture → result | ☑ done | In-page `#notes` / `#note-*` with How it shipped links |
+| S3 | Screenshots / stills (product UI, not stock) | ☐ todo | Blocked on product UI assets |
 
 ### Phase 5 — SEO, resume, polish
 
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
-| P1 | OG image: name + one-line positioning | ☐ todo | `og:image` / Twitter card set |
-| P2 | Resume PDF under `files/` + link from hero/contact | ☐ todo | If D5 = yes |
+| P1 | OG image: name + one-line positioning | ☑ done | `files/og-image.png` + og/twitter meta |
+| P2 | Resume PDF under `files/` + link from hero/contact | ☑ partial | Markdown CV linked from Contact (no PDF; D5 still wontfix) |
 | P3 | Meta description reflects new flagships if positioning shifts | ☑ done | Mentions Okolea, Third River, Gora |
-| P4 | Visual pass: spacing, reveal order, mobile — preserve `.impeccable.md` | ☐ todo | Spot-check after preview |
-| P5 | README: note docs plan + any new files | ☑ done | Points to this doc |
+| P4 | Visual pass: spacing, reveal order, mobile — preserve `.impeccable.md` | ☑ done | Desktop + mobile preview; nav/notes/work-org OK |
+| P5 | README: note docs plan + any new files | ☑ done | Plan + OG + CV noted |
 
 ### Phase 6 — Ship
 
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
-| X1 | Local preview (`python3 -m http.server` or equivalent) | ☐ todo | Spot-check sections |
-| X2 | Commit + push to GitHub Pages source branch | ☐ todo | Live site updated |
-| X3 | Post-ship checklist: links, mobile, OG preview | ☐ todo | No broken URLs |
+| X1 | Local preview (`python3 -m http.server` or equivalent) | ☑ done | Served on :8765; assets 200; content checks passed |
+| X2 | Commit + push to GitHub Pages source branch | ☐ todo | Awaiting explicit request |
+| X3 | Post-ship checklist: links, mobile, OG preview | ☐ todo | After push |
 
 ---
 
@@ -206,6 +206,7 @@ Use only after D1/D2/D4/D6. Placeholders in brackets. Third River products shoul
 | 2026-12-06 | Confirmed: Lengo and Soko Intel are still under development — removed from Selected work flagships; D1/W2/W8 WIP treatment; Experience “building” language. |
 | 2026-12-06 | **Implementation started:** work order + `.work-org` attribution; Baasi + expanded Eneza; Third River Experience; email CTAs; D1–D6 locked as above. node-financejs skipped (private). Remaining: W8, C3, case studies, OG image, preview/ship. |
 | 2026-12-06 | Synced Okolea Experience to updated CV: Consultant Dec 2021–Present; CTO Jun 2018–Dec 2021; Lead MVP-launch copy; Eneza attribution remains on Selected work only. |
+| 2026-12-06 | Continued implementation: OG image + social meta; How it shipped notes (Okolea, GoraAlpha, LuminousCV); CV link; availability lede; Okolea outcome synced to MVP→scale; local preview validated. Remaining: S3 screenshots, X2/X3 ship, W8 post-launch. |
 
 ---
 

@@ -17,16 +17,26 @@
     />
     <meta
       property="og:description"
-      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products end to end."
+      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products — fintech, AI, and high-availability systems."
     />
-    <meta name="twitter:card" content="summary" />
+    <meta
+      property="og:image"
+      content="https://jgithaiga.github.io/files/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
       content="Julius Githaiga — Fullstack Software Developer"
     />
     <meta
       name="twitter:description"
-      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products end to end."
+      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products — fintech, AI, and high-availability systems."
+    />
+    <meta
+      name="twitter:image"
+      content="https://jgithaiga.github.io/files/og-image.png"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -44,6 +54,7 @@
         <a class="nav-brand" href="#top">Julius Githaiga</a>
         <ul class="nav-links">
           <li><a href="#work">Work</a></li>
+          <li><a href="#notes">Notes</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -96,9 +107,13 @@
                 </h3>
                 <p class="work-org">Okolea International</p>
                 <p class="work-outcome">
-                  End-to-end SME lending with ML credit scoring and M-Pesa
-                  payouts. Processed $1M+ in loans for 10,000+ users; owned the
-                  production disbursement path.
+                  Grew SME lending from launched MVP to $1M+ in loans for
+                  10,000+ users — ML credit scoring, M-Pesa payouts, and the
+                  production disbursement path (apply → approve → pay out →
+                  confirm).
+                </p>
+                <p class="work-more">
+                  <a href="#note-okolea">How it shipped</a>
                 </p>
                 <ul class="stack" aria-label="Stack">
                   <li>Angular</li>
@@ -159,6 +174,9 @@
                   AI CV optimizer that scores job match, rewrites an ATS-ready
                   resume, and packages cover letter, outreach, tracking, and
                   interview prep in one workspace.
+                </p>
+                <p class="work-more">
+                  <a href="#note-luminouscv">How it shipped</a>
                 </p>
                 <ul class="stack" aria-label="Stack">
                   <li>Next.js</li>
@@ -224,6 +242,9 @@
                   AI-powered market intelligence with vector search, payments,
                   and analytics. Owned fullstack delivery from architecture to a
                   monetized production MVP in three months.
+                </p>
+                <p class="work-more">
+                  <a href="#note-goraalpha">How it shipped</a>
                 </p>
                 <ul class="stack" aria-label="Stack">
                   <li>React</li>
@@ -293,6 +314,134 @@
               </div>
             </li>
           </ol>
+        </div>
+      </section>
+
+      <section id="notes" class="section notes" aria-labelledby="notes-heading">
+        <div class="section-inner">
+          <header class="section-header reveal" data-reveal>
+            <h2 id="notes-heading">How it shipped</h2>
+            <p class="section-lede">
+              Short notes on problem, role, and result — three products that
+              show the pattern.
+            </p>
+          </header>
+
+          <article
+            id="note-okolea"
+            class="case-note reveal"
+            data-reveal
+          >
+            <h3 class="case-note-title">
+              <a href="#work">Okolea Digital Lending</a>
+            </h3>
+            <p class="work-org">Okolea International</p>
+            <dl class="case-note-dl">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  SMEs needed credit that could disburse reliably over M-Pesa —
+                  without a fragile payout path under real load.
+                </dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>
+                  Led architecture and production ownership from MVP launch
+                  through CTO years: borrower app, ops portal, idempotent
+                  disbursement, then ML scoring once money movement was stable.
+                </dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>
+                  Platform grew to $1M+ in loans for 10,000+ users; the apply →
+                  approve → pay out → confirm path remains the operational
+                  backbone.
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article
+            id="note-goraalpha"
+            class="case-note reveal"
+            data-reveal
+          >
+            <h3 class="case-note-title">
+              <a
+                href="https://goraalpha.com/"
+                rel="noopener noreferrer"
+                target="_blank"
+                >GoraAlpha</a
+              >
+            </h3>
+            <p class="work-org">Gora Network</p>
+            <dl class="case-note-dl">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  Entrepreneurs and investors needed market intelligence that
+                  was searchable, monetizable, and shippable as a real product —
+                  not a demo.
+                </dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>
+                  Owned fullstack delivery end to end — architecture, backend,
+                  frontend, vector search, payments, deployment, and
+                  observability.
+                </dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>
+                  Monetized production MVP in three months; AI-assisted features
+                  and PostgreSQL services expanded the core platform.
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article
+            id="note-luminouscv"
+            class="case-note reveal"
+            data-reveal
+          >
+            <h3 class="case-note-title">
+              <a
+                href="https://luminouscv.com/"
+                rel="noopener noreferrer"
+                target="_blank"
+                >LuminousCV</a
+              >
+            </h3>
+            <p class="work-org">Third River</p>
+            <dl class="case-note-dl">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  Job seekers juggle scoring, rewriting, outreach, and interview
+                  prep across disconnected tools that fight ATS systems.
+                </dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>
+                  Built the product at Third River — Next.js workspace with AI
+                  workflows, PostgreSQL, Paystack billing, and Vercel delivery.
+                </dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>
+                  One workspace for match scoring, ATS-ready rewrites, cover
+                  letters, outreach tracking, and interview prep.
+                </dd>
+              </div>
+            </dl>
+          </article>
         </div>
       </section>
 
@@ -502,7 +651,8 @@
           <header class="section-header reveal" data-reveal>
             <h2 id="contact-heading">Let’s talk</h2>
             <p class="section-lede">
-              Hiring, collaboration, or a product to ship — drop a line.
+              Open to hiring conversations, collaboration, and products that
+              need to ship — drop a line.
             </p>
           </header>
 
@@ -534,6 +684,12 @@
                 rel="noopener noreferrer"
                 target="_blank"
                 >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="files/Julius%20Githaiga%20-%20CV%20Fullstack.md"
+                >CV</a
               >
             </li>
           </ul>

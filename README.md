@@ -8,6 +8,8 @@ Personal portfolio for [Julius Githaiga](https://jgithaiga.github.io/), served v
 - `styles.css` — layout, typography, and theme
 - `main.js` — scroll reveals and footer year
 - `docs/portfolio-showcase-plan.md` — showcase plan and implementation tracker
+- `files/og-image.png` — Open Graph / social share image
+- `files/Julius Githaiga - CV Fullstack.md` — résumé (linked from Contact)
 
 ## Local preview
 
