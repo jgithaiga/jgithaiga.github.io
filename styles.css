@@ -749,7 +749,8 @@ a:focus-visible {
   color: var(--color-accent);
 }
 
-/* Motion: only hide reveals when JS is active so content stays readable without script */
+/* Motion: .js is added by main.js only after init succeeds, so a missing
+   script leaves content visible. Reduced-motion / no-IO paths never add .js. */
 
 .js .reveal {
   opacity: 0;

@@ -7,10 +7,16 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const reveals = document.querySelectorAll("[data-reveal]");
 
+  // Only enable hide-for-reveal after this script runs successfully. If main.js
+  // never loads, content stays visible (no .js class, no opacity: 0).
   if (reduceMotion || !("IntersectionObserver" in window)) {
-    reveals.forEach((el) => el.classList.add("is-visible"));
     return;
   }
+
+  document.documentElement.classList.add("js");
+  // Flush so opacity:0 applies before is-visible, otherwise the entrance
+  // transition can be skipped in the same frame.
+  void document.documentElement.offsetHeight;
 
   const observer = new IntersectionObserver(
     (entries) => {
