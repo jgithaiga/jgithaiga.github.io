@@ -7,6 +7,7 @@ Personal portfolio for [Julius Githaiga](https://jgithaiga.github.io/), served v
 - `index.html` — portfolio page (work, experience, skills, about, contact)
 - `styles.css` — layout, typography, and theme
 - `main.js` — scroll reveals and footer year
+- `docs/portfolio-showcase-plan.md` — showcase plan and implementation tracker
 
 ## Local preview
 

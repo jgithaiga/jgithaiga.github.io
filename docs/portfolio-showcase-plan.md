@@ -86,45 +86,45 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 
 | ID | Decision | Options | Owner | Status | Notes |
 | --- | --- | --- | --- | --- | --- |
-| D1 | How to surface Lengo / Soko (WIP) | Experience-only · short “Building now” line · omit names until launch | Julius | ☐ todo | **Not** Selected work flagships while under development |
-| D2 | Gora flagship layout | Separate KiX + GoraAlpha **or** one combined Gora Network entry | Julius | ☐ todo | Both are Gora; merge if over item budget |
-| D3 | Contact CTA | mailto / Calendly / both | Julius | ☐ todo | Align with `.impeccable.md` dual CTA |
-| D4 | Public OK + live URLs | Baasi, LuminousCV (+ whether to name Lengo/Soko while WIP; optional Nicely, Fort Living) | Julius | ☐ todo | Confirm names/links safe to publish |
-| D5 | Resume | PDF in `files/` + hero link? | Julius | ☐ todo | Optional |
-| D6 | Org attribution pattern | Title “· Third River” / “· Gora” / “Okolea subsidiary” / Experience-only | Julius | ☐ todo | TR shipped: Baasi, LuminousCV · TR WIP: Lengo, Soko · Gora: GoraAlpha, KiX · Okolea: Lending + Eneza |
+| D1 | How to surface Lengo / Soko (WIP) | Experience-only · short “Building now” line · omit names until launch | Julius | ☑ done | **Experience-only** — named as in development under Third River |
+| D2 | Gora flagship layout | Separate KiX + GoraAlpha **or** one combined Gora Network entry | Julius | ☑ done | **Separate** KiX + Gora/GoraAlpha; both tagged Gora Network |
+| D3 | Contact CTA | mailto / Calendly / both | Julius | ☑ done | **mailto:** `juliusgthg@gmail.com` (hero + contact primary) |
+| D4 | Public OK + live URLs | Baasi, LuminousCV (+ whether to name Lengo/Soko while WIP; optional Nicely, Fort Living) | Julius | ☑ done | Baasi → `baasi.com`; LuminousCV live; Lengo/Soko named in Experience only |
+| D5 | Resume | PDF in `files/` + hero link? | Julius | ☑ wontfix | Markdown CV exists; no PDF link this pass |
+| D6 | Org attribution pattern | Title “· Third River” / “· Gora” / “Okolea subsidiary” / Experience-only | Julius | ☑ done | `.work-org` line under each title |
 
 ### Phase 1 — Selected work (`index.html`)
 
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
-| W1 | Attribute LuminousCV as Third River work (keep URL/outcome; apply D6) | ☐ todo | Clear TR affiliation on the item |
-| W2 | Surface Lengo / Soko per D1 only (Experience and/or Building now — **not** shipped work items) | ☐ todo | No fake metrics; clear “in development” if named |
-| W3 | Add Baasi as Third River flagship (admin + driver + cloud; apply D6) | ☐ todo | Suite story + live/marketing URL if public |
-| W4 | Attribute KiX as Gora work; keep separate or merge with GoraAlpha per D2 | ☐ todo | Clear Gora affiliation; `kix-*` grouped under KiX |
-| W4b | Expand Eneza (Malipo/SACCO) and attribute as Okolea subsidiary; nest under Okolea item if over budget | ☐ todo | Clear Okolea affiliation; accurate live URL(s) + outcome |
-| W5 | Open source strip: keep flutter_sms_inbox; add node-financejs | ☐ todo | Both linked (GitHub/npm/pub.dev as applicable) |
-| W6 | Optional: Paystack webhook router — defer or keep internal until Lengo/Soko ship | ☐ todo | No separate flagship |
-| W7 | Renumber work indices 01…N after edits | ☐ todo | Sequential, consistent markup |
+| W1 | Attribute LuminousCV as Third River work (keep URL/outcome; apply D6) | ☑ done | Clear TR affiliation on the item |
+| W2 | Surface Lengo / Soko per D1 only (Experience and/or Building now — **not** shipped work items) | ☑ done | Named in Third River Experience as in development |
+| W3 | Add Baasi as Third River flagship (admin + driver + cloud; apply D6) | ☑ done | Linked to `https://www.baasi.com/` |
+| W4 | Attribute KiX as Gora work; keep separate or merge with GoraAlpha per D2 | ☑ done | Separate item; Gora Network org line |
+| W4b | Expand Eneza (Malipo/SACCO) and attribute as Okolea subsidiary; nest under Okolea item if over budget | ☑ done | Separate item #02; “Okolea subsidiary” |
+| W5 | Open source strip: keep flutter_sms_inbox; add node-financejs | ☑ partial | flutter_sms_inbox kept; **node-financejs skipped** (private GitHub 404) |
+| W6 | Optional: Paystack webhook router — defer or keep internal until Lengo/Soko ship | ☑ wontfix | Deferred |
+| W7 | Renumber work indices 01…N after edits | ☑ done | 01–07 |
 | W8 | After Lengo/Soko launch: promote to Selected work; move off WIP treatment | ☐ todo | Real URL + outcome sentence; update this plan |
 
 ### Phase 2 — Experience & About
 
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
-| E1 | Add Third River Solutions role to Experience (co-founder / delivery) | ☐ todo | Shipped: Baasi, LuminousCV; WIP: Lengo, Soko Intel (“building” / in development) |
-| E2 | Present-tense roles clear (Okolea / Third River); Gora end date accurate | ☐ todo | Timeline reads current |
-| E2b | Gora Experience blurb names KiX + GoraAlpha as Gora Network products | ☐ todo | KiX not implied as independent employer |
-| E2c | Okolea Experience blurb includes Eneza as subsidiary product line (suite / Malipo / SACCO) | ☐ todo | Eneza not listed as a separate employer |
-| E3 | Optional: other non-TR / non-Okolea clients as partner lines if accurate | ☐ todo | Do **not** list Baasi (Third River), KiX (Gora), or Eneza (Okolea subsidiary) as separate employers |
-| E4 | About: keep Third River mention; point to Experience for product list | ☐ todo | Short, complementary |
+| E1 | Add Third River Solutions role to Experience (co-founder / delivery) | ☑ done | Shipped Baasi + LuminousCV; building Lengo + Soko |
+| E2 | Present-tense roles clear (Okolea / Third River); Gora end date accurate | ☑ done | TR + Okolea Present; Gora through Jan 2026 |
+| E2b | Gora Experience blurb names KiX + GoraAlpha as Gora Network products | ☑ done | Under Gora Network entry |
+| E2c | Okolea Experience blurb includes Eneza as subsidiary product line (suite / Malipo / SACCO) | ☑ done | In CTO blurb |
+| E3 | Optional: other non-TR / non-Okolea clients as partner lines if accurate | ☑ wontfix | Skipped this pass |
+| E4 | About: keep Third River mention; point to Experience for product list | ☑ done | Short pointer to Experience |
 
 ### Phase 3 — Contact & CTAs
 
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
-| C1 | Hero / Contact: add email or calendar CTA per D3 | ☐ todo | Primary path without LinkedIn only |
-| C2 | Keep LinkedIn + Third River + GitHub | ☐ todo | Secondary links intact |
-| C3 | Optional “Available for …” line if open to hire/contract | ☐ todo | Honest availability |
+| C1 | Hero / Contact: add email or calendar CTA per D3 | ☑ done | Email primary on hero + contact |
+| C2 | Keep LinkedIn + Third River + GitHub | ☑ done | LinkedIn + GitHub in contact links; TR secondary CTA |
+| C3 | Optional “Available for …” line if open to hire/contract | ☐ todo | Deferred — confirm availability copy |
 
 ### Phase 4 — Case studies (optional)
 
@@ -140,9 +140,9 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 | --- | --- | --- | --- |
 | P1 | OG image: name + one-line positioning | ☐ todo | `og:image` / Twitter card set |
 | P2 | Resume PDF under `files/` + link from hero/contact | ☐ todo | If D5 = yes |
-| P3 | Meta description reflects new flagships if positioning shifts | ☐ todo | Accurate snippet |
-| P4 | Visual pass: spacing, reveal order, mobile — preserve `.impeccable.md` | ☐ todo | No hero clutter |
-| P5 | README: note docs plan + any new files | ☐ todo | Contributors know where the plan lives |
+| P3 | Meta description reflects new flagships if positioning shifts | ☑ done | Mentions Okolea, Third River, Gora |
+| P4 | Visual pass: spacing, reveal order, mobile — preserve `.impeccable.md` | ☐ todo | Spot-check after preview |
+| P5 | README: note docs plan + any new files | ☑ done | Points to this doc |
 
 ### Phase 6 — Ship
 
@@ -204,6 +204,7 @@ Use only after D1/D2/D4/D6. Placeholders in brackets. Third River products shoul
 | 2026-12-06 | Confirmed: KiX is Gora work — dedicated Gora slot + attribution; D2 is Gora layout (separate vs merge), not Eneza-vs-KiX; E2b updates Gora Experience copy. |
 | 2026-12-06 | Confirmed: Eneza is an Okolea subsidiary — ownership under Okolea; work slot attributed accordingly; E2c / W4b; not a separate employer. |
 | 2026-12-06 | Confirmed: Lengo and Soko Intel are still under development — removed from Selected work flagships; D1/W2/W8 WIP treatment; Experience “building” language. |
+| 2026-12-06 | **Implementation started:** work order + `.work-org` attribution; Baasi + expanded Eneza; Third River Experience; email CTAs; D1–D6 locked as above. node-financejs skipped (private). Remaining: W8, C3, case studies, OG image, preview/ship. |
 
 ---
 
