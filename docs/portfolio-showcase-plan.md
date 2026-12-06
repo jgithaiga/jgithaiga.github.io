@@ -112,9 +112,9 @@ Owner defaults to Julius unless noted. Checkboxes are the source of truth for pr
 | ID | Task | Status | Done when |
 | --- | --- | --- | --- |
 | E1 | Add Third River Solutions role to Experience (co-founder / delivery) | ☑ done | Shipped Baasi + LuminousCV; building Lengo + Soko |
-| E2 | Present-tense roles clear (Okolea / Third River); Gora end date accurate | ☑ done | TR + Okolea Present; Gora through Jan 2026 |
+| E2 | Present-tense roles clear (Okolea / Third River); Gora end date accurate | ☑ done | TR Present; Okolea Consultant Present; CTO ended Dec 2021; Gora through Jan 2026 |
 | E2b | Gora Experience blurb names KiX + GoraAlpha as Gora Network products | ☑ done | Under Gora Network entry |
-| E2c | Okolea Experience blurb includes Eneza as subsidiary product line (suite / Malipo / SACCO) | ☑ done | In CTO blurb |
+| E2c | Okolea Experience aligned to CV (CTO Jun 2018–Dec 2021; Consultant Dec 2021–Present; Lead MVP launch) | ☑ done | Matched `files/Julius Githaiga - CV Fullstack.md`; Eneza stays in Selected work |
 | E3 | Optional: other non-TR / non-Okolea clients as partner lines if accurate | ☑ wontfix | Skipped this pass |
 | E4 | About: keep Third River mention; point to Experience for product list | ☑ done | Short pointer to Experience |
 
@@ -205,6 +205,7 @@ Use only after D1/D2/D4/D6. Placeholders in brackets. Third River products shoul
 | 2026-12-06 | Confirmed: Eneza is an Okolea subsidiary — ownership under Okolea; work slot attributed accordingly; E2c / W4b; not a separate employer. |
 | 2026-12-06 | Confirmed: Lengo and Soko Intel are still under development — removed from Selected work flagships; D1/W2/W8 WIP treatment; Experience “building” language. |
 | 2026-12-06 | **Implementation started:** work order + `.work-org` attribution; Baasi + expanded Eneza; Third River Experience; email CTAs; D1–D6 locked as above. node-financejs skipped (private). Remaining: W8, C3, case studies, OG image, preview/ship. |
+| 2026-12-06 | Synced Okolea Experience to updated CV: Consultant Dec 2021–Present; CTO Jun 2018–Dec 2021; Lead MVP-launch copy; Eneza attribution remains on Selected work only. |
 
 ---
 
