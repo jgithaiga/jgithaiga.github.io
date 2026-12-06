@@ -11,6 +11,16 @@ Fullstack software developer with 15+ years building web and mobile products end
 
 ## Work Experience
 
+### Co-founder  
+**Third River Solutions, Nairobi** · 2016 – Present
+
+Nairobi delivery partner for custom mobile, web, and cloud products. Own products and client work across education, AI tooling, and business ops, concurrent with Okolea and Gora roles.
+
+- Built and shipped Baasi, a school operations platform for African institutions: Angular admin, Flutter driver app, Firebase cloud backend, and Gatsby marketing site.
+- Built LuminousCV end to end: Next.js workspace with AI job-match scoring, ATS-ready rewrites, cover letters and outreach, PostgreSQL, Paystack billing, and Vercel delivery.
+- Building Lengo (AI sales agent for East African B2B) and Soko Intel (market intelligence for founders and SMEs); both still in development.
+- Own architecture through production delivery for engagements: APIs, web/mobile clients, CI/CD, and cloud ops designed for local payment and connectivity realities.
+
 ### Fullstack Software Developer  
 **Gora Network** · Dec 2021 – Jan 2026
 
@@ -88,6 +98,14 @@ End-to-end SME lending product with ML-based credit scoring, real-time loan proc
 ### Eneza Business Suite  
 Cloud-native multi-tenant ERP for SMEs and nonprofits (finance, inventory, billing, CRM). Led core modules, payment/SMS vendor integrations, and deployment/monitoring tooling.  
 **Stack:** Angular, Node.js, Firebase, CI/CD, observability, API integrations
+
+### LuminousCV  
+AI CV optimizer (Third River): job-match scoring, ATS-ready rewrites, cover letter and outreach workspace, Paystack billing. Owned fullstack delivery.  
+**Stack:** Next.js, TypeScript, PostgreSQL, AI workflows, Paystack, Vercel, CI/CD
+
+### Baasi  
+School operations platform for African institutions (Third River): Angular admin, Flutter driver app, Firebase cloud backend, and marketing site. Owned fullstack delivery across web, mobile, and cloud.  
+**Stack:** Angular, Flutter, TypeScript, Firebase, Gatsby, CI/CD
 
 ### KiX Digital  
 Next.js sports NFT marketplace on Firebase/Firestore and EVM (Polygon), with Heroku-hosted Node/Express services (TradingView UDF adapter, on-chain event subscriptions).  

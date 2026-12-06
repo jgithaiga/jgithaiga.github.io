@@ -163,8 +163,20 @@ a:focus-visible {
 }
 
 @media (max-width: 640px) {
+  .nav {
+    flex-wrap: wrap;
+    row-gap: var(--space-sm);
+  }
+
   .nav-links {
-    display: none;
+    width: 100%;
+    gap: var(--space-xs) var(--space-lg);
+  }
+
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
   }
 }
 
@@ -302,6 +314,12 @@ a:focus-visible {
 }
 
 /* Sections */
+
+.section,
+.case-note,
+.work-item {
+  scroll-margin-top: 5.5rem;
+}
 
 .section {
   padding-block: var(--space-5xl);
@@ -468,7 +486,6 @@ a:focus-visible {
   padding-block: var(--space-3xl);
   border-top: 1px solid var(--color-border);
   max-width: 52rem;
-  scroll-margin-top: 5.5rem;
 }
 
 .case-note:last-child {
@@ -732,9 +749,10 @@ a:focus-visible {
   color: var(--color-accent);
 }
 
-/* Motion */
+/* Motion: .js is added by main.js only after init succeeds, so a missing
+   script leaves content visible. Reduced-motion / no-IO paths never add .js. */
 
-.reveal {
+.js .reveal {
   opacity: 0;
   transform: translateY(1.25rem);
   transition:
@@ -742,26 +760,26 @@ a:focus-visible {
     transform var(--duration) var(--ease-out);
 }
 
-.reveal.is-visible {
+.js .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-.hero .reveal:nth-child(1) {
+.js .hero .reveal:nth-child(1) {
   transition-delay: 60ms;
 }
-.hero .reveal:nth-child(2) {
+.js .hero .reveal:nth-child(2) {
   transition-delay: 160ms;
 }
-.hero .reveal:nth-child(3) {
+.js .hero .reveal:nth-child(3) {
   transition-delay: 260ms;
 }
-.hero .reveal:nth-child(4) {
+.js .hero .reveal:nth-child(4) {
   transition-delay: 360ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal {
+  .js .reveal {
     opacity: 1;
     transform: none;
     transition: none;

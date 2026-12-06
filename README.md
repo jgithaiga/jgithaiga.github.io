@@ -4,12 +4,13 @@ Personal portfolio for [Julius Githaiga](https://jgithaiga.github.io/), served v
 
 ## Contents
 
-- `index.html` — portfolio page (work, experience, skills, about, contact)
-- `styles.css` — layout, typography, and theme
-- `main.js` — scroll reveals and footer year
-- `docs/portfolio-showcase-plan.md` — showcase plan and implementation tracker
-- `og-image.png` — Open Graph / social share image
-- `docs/Julius Githaiga - CV.md` — résumé (linked from Contact)
+- `index.html` - portfolio page (work, notes, experience, skills, about, contact)
+- `styles.css` - layout, typography, and theme
+- `main.js` - scroll reveals and footer year
+- `AGENTS.md` - guidance for editing this site
+- `docs/portfolio-showcase-plan.md` - showcase plan and implementation tracker
+- `og-image.png` - Open Graph / social share image
+- `docs/Julius Githaiga - CV.md` / `.pdf` - résumé (PDF linked from Contact)
 
 ## Local preview
 
