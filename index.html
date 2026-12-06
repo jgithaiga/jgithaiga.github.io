@@ -6,9 +6,12 @@
     <title>Julius Githaiga — Fullstack Software Developer</title>
     <meta
       name="description"
-      content="Julius Githaiga is a fullstack software developer in Nairobi with 15+ years shipping web and mobile products — payments, AI features, and high-availability systems."
+      content="Julius Githaiga is a fullstack software developer in Nairobi with 15+ years shipping web and mobile products — fintech, AI features, and high-availability systems via Okolea, Third River, and Gora."
     />
     <link rel="canonical" href="https://jgithaiga.github.io/" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jgithaiga.github.io/" />
     <meta
@@ -17,16 +20,26 @@
     />
     <meta
       property="og:description"
-      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products end to end."
+      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products — fintech, AI, and high-availability systems."
     />
-    <meta name="twitter:card" content="summary" />
+    <meta
+      property="og:image"
+      content="https://jgithaiga.github.io/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
       content="Julius Githaiga — Fullstack Software Developer"
     />
     <meta
       name="twitter:description"
-      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products end to end."
+      content="Nairobi-based fullstack builder. 15+ years shipping web and mobile products — fintech, AI, and high-availability systems."
+    />
+    <meta
+      name="twitter:image"
+      content="https://jgithaiga.github.io/og-image.png"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -44,6 +57,7 @@
         <a class="nav-brand" href="#top">Julius Githaiga</a>
         <ul class="nav-links">
           <li><a href="#work">Work</a></li>
+          <li><a href="#notes">Notes</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -65,12 +79,8 @@
             moves.
           </p>
           <div class="hero-actions reveal" data-reveal>
-            <a
-              class="btn btn-primary"
-              href="https://www.linkedin.com/in/juliusgithaiga"
-              rel="noopener noreferrer"
-              target="_blank"
-              >LinkedIn</a
+            <a class="btn btn-primary" href="mailto:juliusgthg@gmail.com"
+              >Email</a
             >
             <a class="btn btn-secondary" href="#work">View work</a>
           </div>
@@ -98,10 +108,15 @@
                     >Okolea Digital Lending</a
                   >
                 </h3>
+                <p class="work-org">Okolea International</p>
                 <p class="work-outcome">
-                  End-to-end SME lending with ML credit scoring and M-Pesa
-                  payouts. Processed $1M+ in loans for 10,000+ users; owned the
-                  production disbursement path.
+                  Grew SME lending from launched MVP to $1M+ in loans for
+                  10,000+ users — ML credit scoring, M-Pesa payouts, and the
+                  production disbursement path (apply → approve → pay out →
+                  confirm).
+                </p>
+                <p class="work-more">
+                  <a href="#note-okolea">How it shipped</a>
                 </p>
                 <ul class="stack" aria-label="Stack">
                   <li>Angular</li>
@@ -121,6 +136,97 @@
               <div class="work-body">
                 <h3 class="work-title">
                   <a
+                    href="https://www.enezatelecom.com/"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Eneza</a
+                  >
+                </h3>
+                <p class="work-org">Okolea subsidiary</p>
+                <p class="work-outcome">
+                  Multi-tenant business suite for SMEs and nonprofits — finance,
+                  inventory, billing, and CRM — plus Malipo payments and
+                  white-label SACCO admin for members, loans, and mobile money.
+                  Led core modules, payment/SMS integrations, and deployment
+                  tooling.
+                </p>
+                <ul class="stack" aria-label="Stack">
+                  <li>Angular</li>
+                  <li>Node.js</li>
+                  <li>TypeScript</li>
+                  <li>Firebase</li>
+                  <li>CI/CD</li>
+                  <li>GCP</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="work-item reveal" data-reveal>
+              <div class="work-index" aria-hidden="true">03</div>
+              <div class="work-body">
+                <h3 class="work-title">
+                  <a
+                    href="https://luminouscv.com/"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >LuminousCV</a
+                  >
+                </h3>
+                <p class="work-org">Third River</p>
+                <p class="work-outcome">
+                  AI CV optimizer that scores job match, rewrites an ATS-ready
+                  resume, and packages cover letter, outreach, tracking, and
+                  interview prep in one workspace.
+                </p>
+                <p class="work-more">
+                  <a href="#note-luminouscv">How it shipped</a>
+                </p>
+                <ul class="stack" aria-label="Stack">
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>PostgreSQL</li>
+                  <li>AI workflows</li>
+                  <li>CI/CD</li>
+                  <li>PayStack</li>
+                  <li>Vercel</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="work-item reveal" data-reveal>
+              <div class="work-index" aria-hidden="true">04</div>
+              <div class="work-body">
+                <h3 class="work-title">
+                  <a
+                    href="https://www.baasi.com/"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Baasi</a
+                  >
+                </h3>
+                <p class="work-org">Third River</p>
+                <p class="work-outcome">
+                  School operations platform for African institutions — Angular
+                  admin, Flutter driver app, Firebase cloud backend, and
+                  marketing site. Owned fullstack delivery across web, mobile,
+                  and cloud.
+                </p>
+                <ul class="stack" aria-label="Stack">
+                  <li>Angular</li>
+                  <li>Flutter</li>
+                  <li>TypeScript</li>
+                  <li>Firebase</li>
+                  <li>Gatsby</li>
+                  <li>CI/CD</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="work-item reveal" data-reveal>
+              <div class="work-index" aria-hidden="true">05</div>
+              <div class="work-body">
+                <h3 class="work-title">
+                  <a
                     href="https://gora.fi/"
                     rel="noopener noreferrer"
                     target="_blank"
@@ -134,10 +240,14 @@
                     >GoraAlpha</a
                   >
                 </h3>
+                <p class="work-org">Gora Network</p>
                 <p class="work-outcome">
                   AI-powered market intelligence with vector search, payments,
                   and analytics. Owned fullstack delivery from architecture to a
                   monetized production MVP in three months.
+                </p>
+                <p class="work-more">
+                  <a href="#note-goraalpha">How it shipped</a>
                 </p>
                 <ul class="stack" aria-label="Stack">
                   <li>React</li>
@@ -153,7 +263,7 @@
             </li>
 
             <li class="work-item reveal" data-reveal>
-              <div class="work-index" aria-hidden="true">03</div>
+              <div class="work-index" aria-hidden="true">06</div>
               <div class="work-body">
                 <h3 class="work-title">
                   <a
@@ -163,6 +273,7 @@
                     >KiX Digital</a
                   >
                 </h3>
+                <p class="work-org">Gora Network</p>
                 <p class="work-outcome">
                   Next.js sports NFT marketplace on Firebase/Firestore and EVM
                   (Polygon), with Node services for TradingView UDF and on-chain
@@ -182,62 +293,7 @@
             </li>
 
             <li class="work-item reveal" data-reveal>
-              <div class="work-index" aria-hidden="true">04</div>
-              <div class="work-body">
-                <h3 class="work-title">
-                  <a
-                    href="https://luminouscv.com/"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >LuminousCV</a
-                  >
-                </h3>
-                <p class="work-outcome">
-                  AI CV optimizer that scores job match, rewrites an ATS-ready
-                  resume, and packages cover letter, outreach, tracking, and
-                  interview prep in one workspace.
-                </p>
-                <ul class="stack" aria-label="Stack">
-                  <li>Next.js</li>
-                  <li>TypeScript</li>
-                  <li>PostgreSQL</li>
-                  <li>AI workflows</li>
-                  <li>CI/CD</li>
-                  <li>PayStack</li>
-                  <li>Vercel</li>
-                </ul>
-              </div>
-            </li>
-
-            <li class="work-item reveal" data-reveal>
-              <div class="work-index" aria-hidden="true">05</div>
-              <div class="work-body">
-                <h3 class="work-title">
-                  <a
-                    href="https://www.enezatelecom.com/"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >Eneza Business Suite</a
-                  >
-                </h3>
-                <p class="work-outcome">
-                  Cloud-native multi-tenant ERP for SMEs and nonprofits —
-                  finance, inventory, billing, and CRM. Led core modules,
-                  payment/SMS integrations, and deployment tooling.
-                </p>
-                <ul class="stack" aria-label="Stack">
-                  <li>Angular</li>
-                  <li>Node.js</li>
-                  <li>TypeScript</li>
-                  <li>Firebase</li>
-                  <li>CI/CD</li>
-                  <li>GCP</li>
-                </ul>
-              </div>
-            </li>
-
-            <li class="work-item reveal" data-reveal>
-              <div class="work-index" aria-hidden="true">06</div>
+              <div class="work-index" aria-hidden="true">07</div>
               <div class="work-body">
                 <h3 class="work-title">
                   <a
@@ -247,10 +303,11 @@
                     >flutter_sms_inbox</a
                   >
                 </h3>
+                <p class="work-org">Open source</p>
                 <p class="work-outcome">
-                  Open-source Flutter plugin that exposes the device SMS inbox
-                  for OTP verification, backups, and SMS-driven features.
-                  Published on pub.dev.
+                  Flutter plugin that exposes the device SMS inbox for OTP
+                  verification, backups, and SMS-driven features. Published on
+                  pub.dev.
                 </p>
                 <ul class="stack" aria-label="Stack">
                   <li>Flutter</li>
@@ -260,6 +317,134 @@
               </div>
             </li>
           </ol>
+        </div>
+      </section>
+
+      <section id="notes" class="section notes" aria-labelledby="notes-heading">
+        <div class="section-inner">
+          <header class="section-header reveal" data-reveal>
+            <h2 id="notes-heading">How it shipped</h2>
+            <p class="section-lede">
+              Short notes on problem, role, and result — three products that
+              show the pattern.
+            </p>
+          </header>
+
+          <article
+            id="note-okolea"
+            class="case-note reveal"
+            data-reveal
+          >
+            <h3 class="case-note-title">
+              <a href="#work">Okolea Digital Lending</a>
+            </h3>
+            <p class="work-org">Okolea International</p>
+            <dl class="case-note-dl">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  SMEs needed credit that could disburse reliably over M-Pesa —
+                  without a fragile payout path under real load.
+                </dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>
+                  Led architecture and production ownership from MVP launch
+                  through CTO years: borrower app, ops portal, idempotent
+                  disbursement, then ML scoring once money movement was stable.
+                </dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>
+                  Platform grew to $1M+ in loans for 10,000+ users; the apply →
+                  approve → pay out → confirm path remains the operational
+                  backbone.
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article
+            id="note-goraalpha"
+            class="case-note reveal"
+            data-reveal
+          >
+            <h3 class="case-note-title">
+              <a
+                href="https://goraalpha.com/"
+                rel="noopener noreferrer"
+                target="_blank"
+                >GoraAlpha</a
+              >
+            </h3>
+            <p class="work-org">Gora Network</p>
+            <dl class="case-note-dl">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  Entrepreneurs and investors needed market intelligence that
+                  was searchable, monetizable, and shippable as a real product —
+                  not a demo.
+                </dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>
+                  Owned fullstack delivery end to end — architecture, backend,
+                  frontend, vector search, payments, deployment, and
+                  observability.
+                </dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>
+                  Monetized production MVP in three months; AI-assisted features
+                  and PostgreSQL services expanded the core platform.
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article
+            id="note-luminouscv"
+            class="case-note reveal"
+            data-reveal
+          >
+            <h3 class="case-note-title">
+              <a
+                href="https://luminouscv.com/"
+                rel="noopener noreferrer"
+                target="_blank"
+                >LuminousCV</a
+              >
+            </h3>
+            <p class="work-org">Third River</p>
+            <dl class="case-note-dl">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  Job seekers juggle scoring, rewriting, outreach, and interview
+                  prep across disconnected tools that fight ATS systems.
+                </dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>
+                  Built the product at Third River — Next.js workspace with AI
+                  workflows, PostgreSQL, Paystack billing, and Vercel delivery.
+                </dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>
+                  One workspace for match scoring, ATS-ready rewrites, cover
+                  letters, outreach tracking, and interview prep.
+                </dd>
+              </div>
+            </dl>
+          </article>
         </div>
       </section>
 
@@ -287,32 +472,65 @@
           <ol class="timeline">
             <li class="timeline-item reveal" data-reveal>
               <div class="timeline-meta">
-                <time datetime="2021-12">Dec 2021 – Jan 2026</time>
-                <span class="timeline-org">Gora Network</span>
+                <time datetime="2016">2016 – Present</time>
+                <span class="timeline-org">Third River Solutions</span>
               </div>
               <div class="timeline-content">
-                <h3>Fullstack Software Developer</h3>
+                <h3>Co-founder</h3>
                 <p>
-                  Shipped KiX Digital and owned GoraAlpha end to end —
-                  architecture, backend, frontend, deployment, and
-                  observability. Built AI-assisted features including vector
-                  search and agent workflows; set up CI/CD and mentored juniors.
+                  Nairobi delivery partner for custom mobile, web, and cloud
+                  products. Shipped Baasi and LuminousCV; building Lengo (AI
+                  sales agent) and Soko Intel (market intelligence) — both still
+                  in development.
                 </p>
               </div>
             </li>
 
             <li class="timeline-item reveal" data-reveal>
               <div class="timeline-meta">
-                <time datetime="2018-06">Jun 2018 – Present</time>
+                <time datetime="2021-12">Dec 2021 – Present</time>
+                <span class="timeline-org">Okolea International</span>
+              </div>
+              <div class="timeline-content">
+                <h3>Senior Software Developer (Consultant)</h3>
+                <p>
+                  Hands-on consultant for Okolea’s Firebase/GCP lending platform
+                  — sustaining the production loan path (including idempotent
+                  M-Pesa disbursement), CI/CD and monitoring, and shipping
+                  features with product and operations. Concurrent with Gora.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal" data-reveal>
+              <div class="timeline-meta">
+                <time datetime="2021-12">Dec 2021 – Jan 2026</time>
+                <span class="timeline-org">Gora Network</span>
+              </div>
+              <div class="timeline-content">
+                <h3>Fullstack Software Developer</h3>
+                <p>
+                  Shipped KiX Digital and led GoraAlpha end to end —
+                  architecture through a monetized production MVP in three
+                  months. Built AI-assisted features including vector search and
+                  agent workflows; set up CI/CD and mentored juniors.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal" data-reveal>
+              <div class="timeline-meta">
+                <time datetime="2018-06">Jun 2018 – Dec 2021</time>
                 <span class="timeline-org">Okolea International</span>
               </div>
               <div class="timeline-content">
                 <h3>Chief Technology Officer</h3>
                 <p>
-                  Hands-on fullstack lead for a high-availability lending
-                  platform on Firebase/GCP. Architected borrower app, ops
-                  portal, ML scoring, and idempotent M-Pesa disbursement;
-                  partnered daily with product and operations.
+                  Hands-on fullstack CTO on Firebase/GCP. Grew the digital
+                  lending platform from launched MVP to $1M+ in loans for
+                  10,000+ users; hardened the apply → pay out path, layered ML
+                  credit scoring and ops controls, and established CI/CD and
+                  incident response.
                 </p>
               </div>
             </li>
@@ -325,9 +543,9 @@
               <div class="timeline-content">
                 <h3>Lead Software Developer &amp; Architect</h3>
                 <p>
-                  Built Firebase-backed fintech services with Angular and
-                  Node.js; improved performance and scalability as the startup
-                  grew.
+                  Architected and launched Okolea’s digital lending MVP —
+                  Flutter borrower app, Angular ops portal, Node/Firebase API,
+                  and fault-tolerant M-Pesa payouts that took the product live.
                 </p>
               </div>
             </li>
@@ -413,14 +631,15 @@
               hold up under real use.
             </p>
             <p>
-              I also co-founded
+              Through
               <a
                 href="https://thirdriver.io/"
                 rel="noopener noreferrer"
                 target="_blank"
                 >Third River Solutions</a
-              >, a Nairobi delivery partner for custom mobile, web, and cloud
-              products.
+              >
+              I ship products and partner with African businesses — details in
+              Experience.
             </p>
           </div>
         </div>
@@ -435,17 +654,14 @@
           <header class="section-header reveal" data-reveal>
             <h2 id="contact-heading">Let’s talk</h2>
             <p class="section-lede">
-              Hiring, collaboration, or a product to ship — drop a line.
+              Open to hiring conversations, collaboration, and products that
+              need to ship — drop a line.
             </p>
           </header>
 
           <div class="contact-actions reveal" data-reveal>
-            <a
-              class="btn btn-primary"
-              href="https://www.linkedin.com/in/juliusgithaiga"
-              rel="noopener noreferrer"
-              target="_blank"
-              >LinkedIn</a
+            <a class="btn btn-primary" href="mailto:juliusgthg@gmail.com"
+              >Email</a
             >
             <a
               class="btn btn-secondary"
@@ -459,10 +675,26 @@
           <ul class="contact-links reveal" data-reveal>
             <li>
               <a
+                href="https://www.linkedin.com/in/juliusgithaiga"
+                rel="noopener noreferrer"
+                target="_blank"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a
                 href="https://github.com/jgithaiga"
                 rel="noopener noreferrer"
                 target="_blank"
                 >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="docs/Julius%20Githaiga%20-%20CV.pdf"
+                rel="noopener noreferrer"
+                target="_blank"
+                >CV</a
               >
             </li>
           </ul>
